@@ -1,1 +1,133 @@
-# starparty-releases
+# StarParty
+
+**Your Seestar sky on the big screen.** · [Français plus bas ↓](#français)
+
+StarParty shows what your **ZWO Seestar S50** is photographing on a TV or projector, live, while the picture builds up frame after frame. Made for star parties, astronomy clubs, schools and family evenings: everyone watches the nebula appear together, instead of crowding around a phone.
+
+![StarParty showing M 42 while the Seestar stacks](docs/stacking-en.png)
+
+## What it does
+
+- **Finds your Seestar by itself** on the Wi-Fi: no address to type.
+- **Shows each new stacked image** as soon as the Seestar has it, with the target name, integration time and frame count.
+- **TV window and full screen** for a second screen or a projector; rotate, zoom and fill the screen.
+- **Red night mode** that keeps everyone's eyes dark-adapted.
+- **Demo for cloudy nights**: three real Seestar nights (M 42, M 33, NGC 891) replayed frame by frame, then in their AI Enhanced version. Also a way to try StarParty before you own a Seestar.
+- **Never controls the telescope**: you keep using the Seestar app as usual. StarParty only listens.
+- **Works without Internet** (only the local Wi-Fi to the Seestar). English and French.
+
+| AI Enhanced version | Settings | Night mode |
+|---|---|---|
+| ![](docs/ai-enhanced-en.png) | ![](docs/settings-en.png) | ![](docs/night-en.png) |
+
+## Download
+
+**[⬇ Latest version](https://github.com/jeanne0r/starparty-releases/releases/latest)**, then pick the file for your computer:
+
+| Your computer | File |
+|---|---|
+| Mac with Apple chip (M1–M4) | `StarParty-…-mac-apple-silicon.zip` |
+| Mac with Intel processor | `StarParty-…-mac-intel.zip` |
+| Windows 10 / 11 (64-bit) | `StarParty-Setup-….exe` |
+
+Which Mac? Apple menu  › About This Mac: "Chip Apple M…" or "Processor Intel…". The other files of a release are used by the automatic update: you do not need them.
+
+## Install
+
+### Mac
+1. Unzip, drag **StarParty** into **Applications**, open it.
+2. StarParty is not signed by Apple yet, so macOS blocks it the first time: click **Done**, open **System Settings › Privacy & Security**, scroll to *"StarParty" was blocked…*, click **Open Anyway** and confirm with your password. Open StarParty again and click **Open**. (macOS 14 or older: Control-click StarParty › Open › Open.)
+3. A Terminal window named StarParty opens with the app: keep it open (you may minimise it). Closing it stops StarParty.
+4. If macOS asks whether **Terminal** may find devices on your local network, click **Allow**: this is how StarParty reaches the Seestar.
+
+### Windows
+1. Run `StarParty-Setup-….exe`. If Windows shows *"Windows protected your PC"*, click **More info › Run anyway**. No administrator rights needed.
+2. Open StarParty from the desktop or the Start menu. If the firewall asks about Python, allow **private networks**.
+
+## Use
+
+1. Put the computer and the Seestar on the **same Wi-Fi** (station mode in the Seestar app). Avoid guest networks, which keep devices apart.
+2. Open StarParty: your browser shows it and the Seestar is found within seconds.
+3. Start your observation in the **Seestar app** as usual. Each new stacked image appears in StarParty.
+4. Plug in the TV or projector and click **TV window** (or **Full screen**). Click the title or the text under the image to write your own.
+5. To stop: **Settings › Quit StarParty**.
+
+No Seestar or cloudy sky? Click **See the demo**, or choose *Demo · no telescope* in Settings › Advanced.
+
+## Updates
+
+StarParty checks this page at start-up and offers new versions in **Settings**: one click installs them and StarParty restarts. Every update is signed; StarParty refuses anything that is not. Nothing about you or your pictures is ever sent.
+
+## Notes
+
+- StarParty is an independent project. Seestar is a trademark of ZWO; StarParty is not made or endorsed by ZWO.
+- Third-party components and their licences are listed in `THIRD-PARTY.txt` inside each download. Their source code, and StarParty's own Python code, are included in the download.
+- Demo pictures: photographed with a Seestar S50 by the StarParty author; free to use with StarParty.
+
+---
+
+## Français
+
+**Le ciel du Seestar sur grand écran.**
+
+StarParty affiche sur une TV ou un projecteur ce que photographie votre **Seestar S50 de ZWO**, en direct, pendant que l'image se construit pose après pose. Pour les soirées d'observation, les clubs d'astronomie, les écoles et les soirées en famille : tout le monde voit la nébuleuse apparaître ensemble, au lieu de se serrer autour d'un téléphone.
+
+![StarParty affiche M 42 pendant l'empilement du Seestar](docs/stacking-fr.png)
+
+## Ce que fait StarParty
+
+- **Trouve le Seestar tout seul** sur le Wi-Fi : aucune adresse à taper.
+- **Affiche chaque nouvelle image empilée** dès que le Seestar l'a, avec le nom de la cible, le temps d'intégration et le nombre de poses.
+- **Fenêtre TV et plein écran** pour un second écran ou un projecteur ; rotation, zoom, remplissage de l'écran.
+- **Mode nuit rouge** qui préserve la vision nocturne de tous.
+- **Démo pour les nuits nuageuses** : trois vraies soirées au Seestar (M 42, M 33, NGC 891) rejouées pose après pose, puis en version AI Enhanced. Permet aussi d'essayer StarParty avant d'avoir un Seestar.
+- **Ne pilote jamais le télescope** : vous utilisez l'app Seestar comme d'habitude, StarParty ne fait qu'écouter.
+- **Fonctionne sans Internet** (seulement le Wi-Fi local vers le Seestar). Français et anglais.
+
+| Version AI Enhanced | Réglages | Mode nuit |
+|---|---|---|
+| ![](docs/ai-enhanced-fr.png) | ![](docs/settings-fr.png) | ![](docs/night-fr.png) |
+
+## Télécharger
+
+**[⬇ Dernière version](https://github.com/jeanne0r/starparty-releases/releases/latest)**, puis choisissez le fichier de votre ordinateur :
+
+| Votre ordinateur | Fichier |
+|---|---|
+| Mac avec puce Apple (M1–M4) | `StarParty-…-mac-apple-silicon.zip` |
+| Mac avec processeur Intel | `StarParty-…-mac-intel.zip` |
+| Windows 10 / 11 (64 bits) | `StarParty-Setup-….exe` |
+
+Quel Mac ? Menu  › À propos de ce Mac : « Puce Apple M… » ou « Processeur Intel… ». Les autres fichiers d'une version servent à la mise à jour automatique : inutile de les télécharger.
+
+## Installer
+
+### Mac
+1. Décompressez, glissez **StarParty** dans **Applications**, ouvrez-le.
+2. StarParty n'est pas encore signé par Apple : macOS le bloque la première fois. Cliquez **Terminé**, ouvrez **Réglages Système › Confidentialité et sécurité**, descendez jusqu'à *« StarParty » a été bloqué…*, cliquez **Ouvrir quand même** et confirmez avec votre mot de passe. Rouvrez StarParty et cliquez **Ouvrir**. (macOS 14 ou plus ancien : clic droit sur StarParty › Ouvrir › Ouvrir.)
+3. Une fenêtre Terminal « StarParty » s'ouvre avec l'app : laissez-la ouverte (réduite si vous voulez). La fermer arrête StarParty.
+4. Si macOS demande si **Terminal** peut trouver des appareils sur le réseau local, cliquez **Autoriser** : c'est ainsi que StarParty joint le Seestar.
+
+### Windows
+1. Lancez `StarParty-Setup-….exe`. Si Windows affiche *« Windows a protégé votre ordinateur »*, cliquez **Informations complémentaires › Exécuter quand même**. Pas besoin de droits administrateur.
+2. Ouvrez StarParty depuis le Bureau ou le menu Démarrer. Si le pare-feu pose une question pour Python, autorisez les **réseaux privés**.
+
+## Utiliser
+
+1. Mettez l'ordinateur et le Seestar sur le **même Wi-Fi** (mode station dans l'app Seestar). Évitez les réseaux invités, qui isolent les appareils.
+2. Ouvrez StarParty : le navigateur l'affiche et le Seestar est trouvé en quelques secondes.
+3. Lancez l'observation dans l'**app Seestar** comme d'habitude. Chaque nouvelle image empilée apparaît dans StarParty.
+4. Branchez la TV ou le projecteur et cliquez **Fenêtre TV** (ou **Plein écran**). Cliquez sur le titre ou le texte sous l'image pour écrire les vôtres.
+5. Pour arrêter : **Réglages › Quitter StarParty**.
+
+Pas de Seestar, ou ciel couvert ? Cliquez **Voir la démo**, ou choisissez *Démo · sans télescope* dans Réglages › Avancé.
+
+## Mises à jour
+
+StarParty consulte cette page au démarrage et propose les nouvelles versions dans **Réglages** : un clic les installe et StarParty redémarre. Chaque mise à jour est signée ; StarParty refuse tout ce qui ne l'est pas. Rien sur vous ni sur vos images n'est jamais envoyé.
+
+## Remarques
+
+- StarParty est un projet indépendant. Seestar est une marque de ZWO ; StarParty n'est ni conçu ni approuvé par ZWO.
+- Les composants tiers et leurs licences sont listés dans `THIRD-PARTY.txt` dans chaque téléchargement. Leur code source, et le code Python de StarParty, sont inclus dans le téléchargement.
+- Images de la démo : photographiées avec un Seestar S50 par l'auteur de StarParty ; libres d'usage avec StarParty.

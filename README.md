@@ -10,6 +10,8 @@ StarParty shows what your **ZWO Seestar S50** is photographing on a TV or projec
 
 - **Finds your Seestar by itself** on the Wi-Fi: no address to type.
 - **Shows each new stacked image** as soon as the Seestar has it, with the target name, integration time and frame count.
+- **Tells the audience what they are looking at**: type of object, constellation, distance, a striking fact, and how long ago its light left (148 objects, offline).
+- **Enhance the picture** (one click, or every picture automatically): StarParty removes the light-pollution gradient, neutralises the sky, balances colours, reduces noise and sharpens details, on your computer, in about a second.
 - **TV window and full screen** for a second screen or a projector; rotate, zoom and fill the screen.
 - **Red night mode** that keeps everyone's eyes dark-adapted.
 - **Demo for cloudy nights**: three real Seestar nights (M 42, M 33, NGC 891) replayed frame by frame, then in their AI Enhanced version. Also a way to try StarParty before you own a Seestar.
@@ -78,6 +80,8 @@ StarParty affiche sur une TV ou un projecteur ce que photographie votre **Seesta
 
 - **Trouve le Seestar tout seul** sur le Wi-Fi : aucune adresse à taper.
 - **Affiche chaque nouvelle image empilée** dès que le Seestar l'a, avec le nom de la cible, le temps d'intégration et le nombre de poses.
+- **Dit au public ce qu'il regarde** : type d'objet, constellation, distance, une anecdote, et depuis combien de temps sa lumière voyage (148 objets, hors ligne).
+- **Améliorer l'image** (un clic, ou automatiquement à chaque image) : StarParty retire le gradient de pollution lumineuse, neutralise le fond de ciel, équilibre les couleurs, réduit le bruit et renforce les détails, sur votre ordinateur, en une seconde environ.
 - **Fenêtre TV et plein écran** pour un second écran ou un projecteur ; rotation, zoom, remplissage de l'écran.
 - **Mode nuit rouge** qui préserve la vision nocturne de tous.
 - **Démo pour les nuits nuageuses** : trois vraies soirées au Seestar (M 42, M 33, NGC 891) rejouées pose après pose, puis en version AI Enhanced. Permet aussi d'essayer StarParty avant d'avoir un Seestar.

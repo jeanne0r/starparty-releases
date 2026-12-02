@@ -56,6 +56,16 @@ Which Mac? Apple menu  › About This Mac: "Chip Apple M…" or "Processor Intel
 
 No Seestar or cloudy sky? Click **See the demo**, or choose *Demo · no telescope* in Settings › Advanced.
 
+## Tested with
+
+| | Status |
+|---|---|
+| Seestar S50, firmware 10.03 | ✅ tested |
+| Seestar S30, S30 Pro, S50 Pro | not tested yet: your feedback is welcome |
+| Mac with Intel processor | ✅ tested |
+| Mac with Apple chip (M1–M4) | not tested yet |
+| Windows 10 / 11 | installer tested; not yet tested on a real PC |
+
 ## Updates
 
 StarParty checks this page at start-up and offers new versions in **Settings**: one click installs them and StarParty restarts. Every update is signed; StarParty refuses anything that is not. No data about you or your pictures is ever sent.
@@ -125,6 +135,16 @@ Quel Mac ? Menu  › À propos de ce Mac : « Puce Apple M… » ou « Processeu
 5. Pour arrêter : **Réglages › Quitter StarParty**.
 
 Pas de Seestar ou ciel couvert ? Cliquez **Voir la démo**, ou choisissez *Démo · sans télescope* dans Réglages › Avancé.
+
+## Testé avec
+
+| | État |
+|---|---|
+| Seestar S50, firmware 10.03 | ✅ testé |
+| Seestar S30, S30 Pro, S50 Pro | pas encore testé : vos retours sont les bienvenus |
+| Mac avec processeur Intel | ✅ testé |
+| Mac avec puce Apple (M1–M4) | pas encore testé |
+| Windows 10 / 11 | installeur testé ; pas encore testé sur un vrai PC |
 
 ## Mises à jour
 

@@ -1,0 +1,70 @@
+# Builds the small LGPL FFmpeg shipped with StarParty (see ffmpeg/README.md) and
+# publishes it, with the exact FFmpeg source used, as a pre-release (never "latest":
+# the StarParty updater follows the latest release).
+name: ffmpeg (LGPL)
+on:
+  push:
+    paths: ['ffmpeg/**', '.github/workflows/ffmpeg.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    strategy:
+      matrix:
+        include:
+          - target: mac-arm64
+            os: macos-15
+          - target: mac-x86_64
+            os: macos-15
+          - target: windows
+            os: ubuntu-24.04
+          - target: linux
+            os: ubuntu-24.04
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tools (Mac)
+        if: runner.os == 'macOS'
+        run: brew install nasm
+      - name: Tools (Linux / Windows cross-build)
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y nasm mingw-w64
+      - name: Build
+        run: sh ffmpeg/build.sh ${{ matrix.target }} "$PWD/out"
+      - name: Check (licence line and RTSP/H.264/H.265 support)
+        if: matrix.target != 'windows'
+        run: |
+          ./out/ffmpeg-*-${{ matrix.target }} -hide_banner -L | head -3
+          ./out/ffmpeg-*-${{ matrix.target }} -hide_banner -decoders | grep -E ' (h264|hevc) '
+          ./out/ffmpeg-*-${{ matrix.target }} -hide_banner -demuxers | grep -w rtsp
+          file out/ffmpeg-*-${{ matrix.target }} || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ffmpeg-${{ matrix.target }}
+          path: out/
+  publish:
+    needs: build
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: dist
+          merge-multiple: true
+      - name: Source and recipe
+        run: |
+          VERSION=$(sed -n 's/^VERSION=//p' ffmpeg/build.sh)
+          echo "VERSION=$VERSION" >> "$GITHUB_ENV"
+          curl -fsSLO "https://ffmpeg.org/releases/ffmpeg-$VERSION.tar.xz"
+          mv "ffmpeg-$VERSION.tar.xz" dist/
+          cp ffmpeg/build.sh ffmpeg/README.md dist/
+          (cd dist && sha256sum * > SHA256SUMS.txt && ls -la)
+      - name: Pre-release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="ffmpeg-$VERSION-lgpl"
+          gh release delete "$TAG" --yes --cleanup-tag 2>/dev/null || true
+          gh release create "$TAG" dist/* --prerelease --latest=false \
+            --title "FFmpeg $VERSION (LGPL) used by StarParty" --notes-file ffmpeg/README.md

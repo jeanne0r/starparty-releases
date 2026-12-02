@@ -37,7 +37,7 @@ StarParty shows what your **ZWO Seestar S50** is photographing on a TV or projec
 
 | Your computer | File |
 |---|---|
-| Mac with Apple chip (M1–M4) | `StarParty-…-mac-apple-silicon.zip` |
+| Mac with Apple chip (M1 or later) | `StarParty-…-mac-apple-silicon.zip` |
 | Mac with Intel processor | `StarParty-…-mac-intel.zip` |
 | Windows 10 / 11 (64-bit) | `StarParty-Setup-….exe` |
 
@@ -70,9 +70,10 @@ No Seestar or cloudy sky? Click **See the demo**, or choose *Demo · no telescop
 | | Status |
 |---|---|
 | Seestar S50, firmware 10.03 | ✅ tested |
-| Seestar S30, S30 Pro, S50 Pro | not tested yet: your feedback is welcome |
+| Seestar S50 Pro | ✅ tested by a user |
+| Seestar S30, S30 Pro | not tested yet: your feedback is welcome |
 | Mac with Intel processor | ✅ tested |
-| Mac with Apple chip (M1–M4) | not tested yet |
+| Mac with Apple chip | ✅ tested (M5) |
 | Windows 10 / 11 | ✅ tested (app and licence); Seestar live not yet tested on Windows |
 
 ## Updates
@@ -131,7 +132,7 @@ StarParty affiche sur une TV ou un projecteur ce que photographie votre **Seesta
 
 | Votre ordinateur | Fichier |
 |---|---|
-| Mac avec puce Apple (M1–M4) | `StarParty-…-mac-apple-silicon.zip` |
+| Mac avec puce Apple (M1 ou plus récente) | `StarParty-…-mac-apple-silicon.zip` |
 | Mac avec processeur Intel | `StarParty-…-mac-intel.zip` |
 | Windows 10 / 11 (64 bits) | `StarParty-Setup-….exe` |
 
@@ -164,9 +165,10 @@ Pas de Seestar ou ciel couvert ? Cliquez **Voir la démo**, ou choisissez *Démo
 | | État |
 |---|---|
 | Seestar S50, firmware 10.03 | ✅ testé |
-| Seestar S30, S30 Pro, S50 Pro | pas encore testé : vos retours sont les bienvenus |
+| Seestar S50 Pro | ✅ testé par un utilisateur |
+| Seestar S30, S30 Pro | pas encore testé : vos retours sont les bienvenus |
 | Mac avec processeur Intel | ✅ testé |
-| Mac avec puce Apple (M1–M4) | pas encore testé |
+| Mac avec puce Apple | ✅ testé (M5) |
 | Windows 10 / 11 | ✅ testé (app et licence) ; Seestar en direct pas encore testé sous Windows |
 
 ## Mises à jour

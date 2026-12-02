@@ -86,7 +86,7 @@ Your pictures never leave your computer. StarParty only goes online to check for
 ## Notes
 
 - StarParty is an independent project. Seestar is a trademark of ZWO; StarParty is not made or endorsed by ZWO.
-- © 2026 the author of StarParty. All rights reserved.
+- © 2026 the author of StarParty. All rights reserved. Use of StarParty is subject to its [terms of use](TERMS.md).
 - Third-party components and their licences are listed in the `THIRD-PARTY.txt` file of each download. FFmpeg (LGPL 2.1 or later) source and build recipe: [FFmpeg used by StarParty](https://github.com/jeanne0r/starparty-releases/releases/tag/ffmpeg-9.1-lgpl).
 - Demo nights: taken with a Seestar S50 by the author of StarParty. Simulation pictures: by どがさん on Wikimedia Commons, CC0 (public domain).
 
@@ -180,6 +180,6 @@ Vos images ne quittent jamais votre ordinateur. StarParty ne va sur Internet que
 ## Remarques
 
 - StarParty est un projet indépendant. Seestar est une marque de ZWO ; StarParty n'est ni conçu ni approuvé par ZWO.
-- © 2026 l'auteur de StarParty. Tous droits réservés.
+- © 2026 l'auteur de StarParty. Tous droits réservés. L'utilisation de StarParty est soumise à ses [conditions d'utilisation](TERMS.md#conditions-dutilisation).
 - Les composants tiers et leurs licences sont listés dans le fichier `THIRD-PARTY.txt` de chaque téléchargement. Code source et recette de compilation de FFmpeg (LGPL 2.1 ou ultérieure) : [FFmpeg utilisé par StarParty](https://github.com/jeanne0r/starparty-releases/releases/tag/ffmpeg-9.1-lgpl).
 - Soirées de la démo : prises avec un Seestar S50 par l'auteur de StarParty. Images de la simulation : de どがさん sur Wikimedia Commons, CC0 (domaine public).

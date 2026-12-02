@@ -22,6 +22,15 @@ StarParty shows what your **ZWO Seestar S50** is photographing on a TV or projec
 |---|---|---|
 | ![](docs/enhanced-en.png) | ![](docs/settings-en.png) | ![](docs/night-en.png) |
 
+## Price
+
+**Become one of the first 50 StarParty Founding Members and get a free lifetime license!**
+
+- **Try it first:** 3 free observation nights with your Seestar (a night runs from noon to noon). The demo and the projection test are always free.
+- **Then a one-time purchase: 10 EUR.** Lifetime licence, on 2 computers (Mac or Windows). No subscription, no account to create.
+- **How:** in StarParty, Settings › Licence › *Get my free Founding Member license* (or *Request License* once the 50 are gone). Payment and licence delivery by [Polar](https://polar.sh), which also keeps your key in your customer area.
+- Works offline once activated (checks the licence when it is online).
+
 ## Download
 
 **[⬇ Latest version](https://github.com/jeanne0r/starparty-releases/releases/latest)**, then pick the file for your computer:
@@ -101,6 +110,15 @@ StarParty affiche sur une TV ou un projecteur ce que photographie votre **Seesta
 | Améliorée par StarParty | Réglages | Mode nuit |
 |---|---|---|
 | ![](docs/enhanced-fr.png) | ![](docs/settings-fr.png) | ![](docs/night-fr.png) |
+
+## Prix
+
+**Devenez l'un des 50 premiers membres fondateurs de StarParty et recevez une licence gratuite à vie !**
+
+- **Essayez d'abord :** 3 nuits d'observation gratuites avec votre Seestar (une nuit va de midi à midi). La démo et le test de projection restent toujours gratuits.
+- **Ensuite, un achat unique : 10 EUR.** Licence à vie, sur 2 ordinateurs (Mac ou Windows). Sans abonnement, sans compte à créer.
+- **Comment :** dans StarParty, Réglages › Licence › *Obtenir ma licence fondateur gratuite* (ou *Obtenir une licence* une fois les 50 parties). Paiement et envoi de la licence par [Polar](https://polar.sh), qui garde aussi votre clé dans votre espace client.
+- Fonctionne hors ligne une fois activée (vérifie la licence quand Internet est disponible).
 
 ## Télécharger
 

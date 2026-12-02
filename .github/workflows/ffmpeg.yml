@@ -4,6 +4,7 @@
 name: ffmpeg (LGPL)
 on:
   push:
+    branches: [main]      # never on the v1.x.y tags of StarParty's releases
     paths: ['ffmpeg/**', '.github/workflows/ffmpeg.yml']
   workflow_dispatch:
 permissions:

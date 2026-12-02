@@ -16,7 +16,7 @@ StarParty shows what your **ZWO Seestar S50** is photographing on a TV or projec
 - **Red night mode** that keeps everyone's eyes dark-adapted.
 - **Demo for cloudy nights**: three real Seestar nights (M 42, M 33, NGC 891) replayed frame by frame, plain or enhanced. Also a way to try StarParty before you own a Seestar.
 - **Never controls the telescope**: you keep using the Seestar app as usual. StarParty only listens.
-- **Works without Internet** (only the local Wi-Fi to the Seestar). English and French.
+- **Works without Internet** during the evening (only the local Wi-Fi to the Seestar), once the licence is activated: it needs a connection at least once a month. English and French.
 
 | Enhanced by StarParty | Settings | Night mode |
 |---|---|---|
@@ -27,9 +27,9 @@ StarParty shows what your **ZWO Seestar S50** is photographing on a TV or projec
 **Become one of the first 50 StarParty Founding Members and get a free lifetime license!**
 
 - **Try it first:** 3 free observation nights with your Seestar (a night runs from noon to noon). The demo and the projection test are always free.
-- **Then a one-time purchase: 10 EUR.** Lifetime licence, on 2 computers (Mac or Windows). No subscription, no account to create.
+- **Then a one-time purchase: 10 EUR** (VAT included in Europe). Lifetime licence, on 2 computers (Mac or Windows). No subscription, no account to create.
 - **How:** in StarParty, Settings › Licence › *Get my free Founding Member license* (or *Request License* once the 50 are gone). Payment and licence delivery by [Polar](https://polar.sh), which also keeps your key in your customer area.
-- Works offline once activated (checks the licence when it is online).
+- Works offline once activated: it checks the licence when online, and needs Internet at least once a month.
 
 ## Download
 
@@ -73,17 +73,22 @@ No Seestar or cloudy sky? Click **See the demo**, or choose *Demo · no telescop
 | Seestar S30, S30 Pro, S50 Pro | not tested yet: your feedback is welcome |
 | Mac with Intel processor | ✅ tested |
 | Mac with Apple chip (M1–M4) | not tested yet |
-| Windows 10 / 11 | installer tested; not yet tested on a real PC |
+| Windows 10 / 11 | ✅ tested (app and licence); Seestar live not yet tested on Windows |
 
 ## Updates
 
-StarParty checks this page at start-up and offers new versions in **Settings**: one click installs them and StarParty restarts. Every update is signed; StarParty refuses anything that is not. No data about you or your pictures is ever sent.
+StarParty checks this page at start-up, announces new versions on its start screen and in **Settings**: one click installs them and StarParty restarts. Every update is signed; StarParty refuses anything that is not.
+
+## Privacy
+
+Your pictures never leave your computer. StarParty only goes online to check for updates (this page) and for the licence: at activation and about once a day, it sends [Polar](https://polar.sh) the licence key, an identifier drawn at random for this computer and the system name (macOS or Windows). Never your name, your computer's name or your pictures. Feedback reports are only sent if you click, after you have read them.
 
 ## Notes
 
 - StarParty is an independent project. Seestar is a trademark of ZWO; StarParty is not made or endorsed by ZWO.
-- Third-party components and their licences are listed in the `THIRD-PARTY.txt` file of each download. Their source code and StarParty's own Python code are included in the download.
-- Demo pictures: taken with a Seestar S50 by the author of StarParty; free to use with StarParty.
+- © 2026 the author of StarParty. All rights reserved.
+- Third-party components and their licences are listed in the `THIRD-PARTY.txt` file of each download. FFmpeg (LGPL 2.1 or later) source and build recipe: [FFmpeg used by StarParty](https://github.com/jeanne0r/starparty-releases/releases/tag/ffmpeg-9.1-lgpl).
+- Demo nights: taken with a Seestar S50 by the author of StarParty. Simulation pictures: by どがさん on Wikimedia Commons, CC0 (public domain).
 
 ---
 
@@ -105,7 +110,7 @@ StarParty affiche sur une TV ou un projecteur ce que photographie votre **Seesta
 - **Mode nuit rouge** qui préserve la vision nocturne de tous.
 - **Démo pour les nuits nuageuses** : trois vraies soirées au Seestar (M 42, M 33, NGC 891) rejouées pose après pose, en version normale ou améliorée. Permet aussi d'essayer StarParty avant d'avoir un Seestar.
 - **Ne pilote jamais le télescope** : vous utilisez l'app Seestar comme d'habitude, StarParty ne fait qu'écouter.
-- **Fonctionne sans Internet** (seulement le Wi-Fi local vers le Seestar). Français et anglais.
+- **Fonctionne sans Internet** pendant la soirée (seulement le Wi-Fi local vers le Seestar), une fois la licence activée : une connexion au moins une fois par mois. Français et anglais.
 
 | Améliorée par StarParty | Réglages | Mode nuit |
 |---|---|---|
@@ -116,9 +121,9 @@ StarParty affiche sur une TV ou un projecteur ce que photographie votre **Seesta
 **Devenez l'un des 50 premiers membres fondateurs de StarParty et recevez une licence gratuite à vie !**
 
 - **Essayez d'abord :** 3 nuits d'observation gratuites avec votre Seestar (une nuit va de midi à midi). La démo et le test de projection restent toujours gratuits.
-- **Ensuite, un achat unique : 10 EUR.** Licence à vie, sur 2 ordinateurs (Mac ou Windows). Sans abonnement, sans compte à créer.
+- **Ensuite, un achat unique : 10 EUR** (TVA comprise en Europe). Licence à vie, sur 2 ordinateurs (Mac ou Windows). Sans abonnement, sans compte à créer.
 - **Comment :** dans StarParty, Réglages › Licence › *Obtenir ma licence fondateur gratuite* (ou *Obtenir une licence* une fois les 50 parties). Paiement et envoi de la licence par [Polar](https://polar.sh), qui garde aussi votre clé dans votre espace client.
-- Fonctionne hors ligne une fois activée (vérifie la licence quand Internet est disponible).
+- Fonctionne hors ligne une fois activée : vérifie la licence quand Internet est disponible, au moins une fois par mois.
 
 ## Télécharger
 
@@ -162,14 +167,19 @@ Pas de Seestar ou ciel couvert ? Cliquez **Voir la démo**, ou choisissez *Démo
 | Seestar S30, S30 Pro, S50 Pro | pas encore testé : vos retours sont les bienvenus |
 | Mac avec processeur Intel | ✅ testé |
 | Mac avec puce Apple (M1–M4) | pas encore testé |
-| Windows 10 / 11 | installeur testé ; pas encore testé sur un vrai PC |
+| Windows 10 / 11 | ✅ testé (app et licence) ; Seestar en direct pas encore testé sous Windows |
 
 ## Mises à jour
 
-StarParty consulte cette page au démarrage et propose les nouvelles versions dans **Réglages** : un clic les installe et StarParty redémarre. Chaque mise à jour est signée ; StarParty refuse tout ce qui ne l'est pas. Aucune donnée sur vous ni sur vos images n'est envoyée.
+StarParty consulte cette page au démarrage, annonce les nouvelles versions sur son écran d'accueil et dans **Réglages** : un clic les installe et StarParty redémarre. Chaque mise à jour est signée ; StarParty refuse tout ce qui ne l'est pas.
+
+## Confidentialité
+
+Vos images ne quittent jamais votre ordinateur. StarParty ne va sur Internet que pour les mises à jour (cette page) et pour la licence : à l'activation puis environ une fois par jour, il envoie à [Polar](https://polar.sh) la clé de licence, un identifiant tiré au hasard pour cet ordinateur et le nom du système (macOS ou Windows). Jamais votre nom, celui de l'ordinateur ni vos images. Les rapports de feedback ne partent que si vous cliquez, après les avoir relus.
 
 ## Remarques
 
 - StarParty est un projet indépendant. Seestar est une marque de ZWO ; StarParty n'est ni conçu ni approuvé par ZWO.
-- Les composants tiers et leurs licences sont listés dans le fichier `THIRD-PARTY.txt` de chaque téléchargement. Leur code source et celui de StarParty (Python) sont inclus dans le téléchargement.
-- Images de la démo : prises avec un Seestar S50 par l'auteur de StarParty ; libres d'utilisation avec StarParty.
+- © 2026 l'auteur de StarParty. Tous droits réservés.
+- Les composants tiers et leurs licences sont listés dans le fichier `THIRD-PARTY.txt` de chaque téléchargement. Code source et recette de compilation de FFmpeg (LGPL 2.1 ou ultérieure) : [FFmpeg utilisé par StarParty](https://github.com/jeanne0r/starparty-releases/releases/tag/ffmpeg-9.1-lgpl).
+- Soirées de la démo : prises avec un Seestar S50 par l'auteur de StarParty. Images de la simulation : de どがさん sur Wikimedia Commons, CC0 (domaine public).

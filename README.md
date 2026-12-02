@@ -1,8 +1,10 @@
+<p align="center"><img src="docs/logo.png" width="128" height="128" alt="StarParty logo"></p>
+
 # StarParty
 
 **Your Seestar sky on the big screen.** · [Français plus bas ↓](#français)
 
-StarParty shows what your **ZWO Seestar S50** is photographing on a TV or projector, live, while the picture builds up frame after frame. Made for star parties, astronomy clubs, schools and family evenings: everyone watches the nebula appear together, instead of crowding around a phone.
+StarParty shows what your **ZWO Seestar** (S50, S50 Pro) is photographing on a TV or projector, live, while the picture builds up frame after frame. Made for star parties, astronomy clubs, schools and family evenings: everyone watches the nebula appear together, instead of crowding around a phone.
 
 ![StarParty showing M 42 while the Seestar stacks](docs/stacking-en.png)
 
@@ -97,7 +99,7 @@ Your pictures never leave your computer. StarParty only goes online to check for
 
 **Le ciel du Seestar sur grand écran.**
 
-StarParty affiche sur une TV ou un projecteur ce que photographie votre **Seestar S50 de ZWO**, en direct, pendant que l'image se construit pose après pose. Pour les soirées d'observation, les clubs d'astronomie, les écoles et les soirées en famille : tout le monde voit la nébuleuse apparaître ensemble, au lieu de se serrer autour d'un téléphone.
+StarParty affiche sur une TV ou un projecteur ce que photographie votre **Seestar de ZWO** (S50, S50 Pro), en direct, pendant que l'image se construit pose après pose. Pour les soirées d'observation, les clubs d'astronomie, les écoles et les soirées en famille : tout le monde voit la nébuleuse apparaître ensemble, au lieu de se serrer autour d'un téléphone.
 
 ![StarParty affiche M 42 pendant l'empilement du Seestar](docs/stacking-fr.png)
 

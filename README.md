@@ -11,10 +11,11 @@ StarParty shows what your **ZWO Seestar** (S50, S50 Pro) is photographing on a T
 ## What it does
 
 - **Finds your Seestar by itself** on the Wi-Fi: no address to type.
-- **Shows each new stacked image** as soon as the Seestar produces it, with the target name, integration time and frame count.
-- **Tells the audience what they are looking at**: type of object, constellation, distance, a striking fact, and how long ago its light left (148 objects, offline).
-- **Enhances the picture** (one click, or every picture automatically): StarParty removes the light-pollution gradient, neutralises the sky, balances colours, reduces noise and sharpens details, on your computer, in about a second.
+- **Shows each new stacked image** as soon as the Seestar produces it, with the target name, integration time, frame count and mosaic progress. Also the Seestar's live video in Scenery mode.
+- **Tells the audience what they are looking at**: type of object, constellation, distance, a striking fact, and how long ago its light left (148 objects, offline), plus the other objects sharing the field (e.g. M 32 and M 110 next to Andromeda).
+- **Enhances the picture** (one click, or every picture automatically): StarParty removes the light-pollution gradient, neutralises the sky, balances colours, reduces noise and sharpens details, on your computer, in about a second. **New: the *Stars* slider** makes the stars discreet so nebulae and galaxies stand out.
 - **TV window and full screen** for a second screen or a projector; rotate, zoom and fill the screen.
+- **Your own photos too**: drop a Seestar export (or any JPEG/PNG) to show and enhance it.
 - **Red night mode** that keeps everyone's eyes dark-adapted.
 - **Demo for cloudy nights**: three real Seestar nights (M 42, M 33, NGC 891) replayed frame by frame, plain or enhanced. Also a way to try StarParty before you own a Seestar.
 - **Never controls the telescope**: you keep using the Seestar app as usual. StarParty only listens.
@@ -106,10 +107,11 @@ StarParty affiche sur une TV ou un projecteur ce que photographie votre **Seesta
 ## Ce que fait StarParty
 
 - **Trouve le Seestar tout seul** sur le Wi-Fi : aucune adresse à taper.
-- **Affiche chaque nouvelle image empilée** dès que le Seestar la produit, avec le nom de la cible, le temps d'intégration et le nombre de poses.
-- **Dit au public ce qu'il regarde** : type d'objet, constellation, distance, une anecdote, et depuis combien de temps sa lumière voyage (148 objets, hors ligne).
-- **Améliore l'image** (un clic, ou automatiquement à chaque image) : StarParty retire le gradient de pollution lumineuse, neutralise le fond de ciel, équilibre les couleurs, réduit le bruit et renforce les détails, sur votre ordinateur, en une seconde environ.
+- **Affiche chaque nouvelle image empilée** dès que le Seestar la produit, avec le nom de la cible, le temps d'intégration, le nombre de poses et l'avancement de la mosaïque. Aussi la vidéo en direct du Seestar en mode Paysage.
+- **Dit au public ce qu'il regarde** : type d'objet, constellation, distance, une anecdote, et depuis combien de temps sa lumière voyage (148 objets, hors ligne), plus les autres objets présents dans le champ (par exemple M 32 et M 110 à côté d'Andromède).
+- **Améliore l'image** (un clic, ou automatiquement à chaque image) : StarParty retire le gradient de pollution lumineuse, neutralise le fond de ciel, équilibre les couleurs, réduit le bruit et renforce les détails, sur votre ordinateur, en une seconde environ. **Nouveau : le curseur *Étoiles*** rend les étoiles discrètes pour faire ressortir nébuleuses et galaxies.
 - **Fenêtre TV et plein écran** pour un second écran ou un projecteur ; rotation, zoom, remplissage de l'écran.
+- **Vos propres photos aussi** : glissez un export du Seestar (ou tout JPEG/PNG) pour l'afficher et l'améliorer.
 - **Mode nuit rouge** qui préserve la vision nocturne de tous.
 - **Démo pour les nuits nuageuses** : trois vraies soirées au Seestar (M 42, M 33, NGC 891) rejouées pose après pose, en version normale ou améliorée. Permet aussi d'essayer StarParty avant d'avoir un Seestar.
 - **Ne pilote jamais le télescope** : vous utilisez l'app Seestar comme d'habitude, StarParty ne fait qu'écouter.

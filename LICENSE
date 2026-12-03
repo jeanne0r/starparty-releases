@@ -1,0 +1,16 @@
+StarParty © 2026 the author of StarParty. All rights reserved.
+
+StarParty is proprietary software, not open source. You may install and use it under its
+terms of use: https://github.com/jeanne0r/starparty-releases/blob/main/TERMS.md
+
+Third-party components keep their own licences, listed in THIRD-PARTY.txt in every download
+(for example FFmpeg under the LGPL, built by ffmpeg/build.sh in this repository; its source is
+published with the "ffmpeg-9.1-lgpl" pre-release).
+
+---
+
+StarParty © 2026 l'auteur de StarParty. Tous droits réservés.
+
+StarParty est un logiciel propriétaire, pas un logiciel libre. Vous pouvez l'installer et
+l'utiliser selon ses conditions d'utilisation (lien ci-dessus). Les composants tiers gardent
+leurs propres licences, listées dans THIRD-PARTY.txt de chaque téléchargement.

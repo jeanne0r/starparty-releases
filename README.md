@@ -43,7 +43,7 @@ The Seestar saves its stacks raw: to make them shine, you would normally process
 
 ## Download
 
-**[⬇ Latest version](https://github.com/jeanne0r/starparty-releases/releases/latest)**, then pick the file for your computer:
+**[⬇ Download](https://github.com/jeanne0r/starparty-releases/releases/latest)**, then pick the file for your computer:
 
 | Your computer | File |
 |---|---|
@@ -148,7 +148,7 @@ Le Seestar enregistre ses empilements bruts : pour les rendre beaux, il faut nor
 
 ## Télécharger
 
-**[⬇ Dernière version](https://github.com/jeanne0r/starparty-releases/releases/latest)**, puis choisissez le fichier de votre ordinateur :
+**[⬇ Télécharger](https://github.com/jeanne0r/starparty-releases/releases/latest)**, puis choisissez le fichier de votre ordinateur :
 
 | Votre ordinateur | Fichier |
 |---|---|

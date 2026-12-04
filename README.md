@@ -2,9 +2,15 @@
 
 # StarParty
 
-**Your Seestar sky on the big screen.** · [Français plus bas ↓](#français)
+**The universe is better shared.** · [Français plus bas ↓](#français)
+
+It doesn't replace the Seestar experience. It shares it.
 
 StarParty shows what your **ZWO Seestar** (S50, S50 Pro) is photographing on a TV or projector, live, while the picture builds up frame after frame. Made for star parties, astronomy clubs, schools and family evenings: everyone watches the nebula appear together, instead of crowding around a phone.
+
+The Seestar saves its stacks raw: to make them shine, you would normally process them by hand afterwards. **StarParty enhances them live, from the first frames**, for everyone in the room.
+
+![The same M 42 stack: raw from the Seestar, then enhanced live by StarParty](docs/before-after-en.jpg)
 
 ![StarParty showing M 42 while the Seestar stacks](docs/stacking-en.png)
 
@@ -13,11 +19,11 @@ StarParty shows what your **ZWO Seestar** (S50, S50 Pro) is photographing on a T
 - **Finds your Seestar by itself** on the Wi-Fi: no address to type.
 - **Shows each new stacked image** as soon as the Seestar produces it, with the target name, integration time, frame count and mosaic progress. Also the Seestar's live video in Scenery mode.
 - **Tells the audience what they are looking at**: type of object, constellation, distance, a striking fact, and how long ago its light left (148 objects, offline), plus the other objects sharing the field (e.g. M 32 and M 110 next to Andromeda).
-- **Enhances the picture** (one click, or every picture automatically): StarParty removes the light-pollution gradient, neutralises the sky, balances colours, reduces noise and sharpens details, on your computer, in about a second. **New: the *Stars* slider** makes the stars discreet so nebulae and galaxies stand out.
+- **Enhances the picture** (one click, or every picture automatically): StarParty removes the light-pollution gradient, neutralises the sky, balances colours, reduces noise and sharpens details, on your computer, in about a second. Faint galaxy arms and discs come out without greying the sky. The *Stars* slider makes the stars discreet so nebulae and galaxies stand out.
 - **TV window and full screen** for a second screen or a projector; rotate, zoom and fill the screen.
 - **Your own photos too**: drop a Seestar export (or any JPEG/PNG) to show and enhance it.
 - **Red night mode** that keeps everyone's eyes dark-adapted.
-- **Demo for cloudy nights**: three real Seestar nights (M 42, M 33, NGC 891) replayed frame by frame, plain or enhanced. Also a way to try StarParty before you own a Seestar.
+- **Demo for cloudy nights**: four real Seestar nights replayed frame by frame, plain or enhanced: M 42, M 33, NGC 891 and **new: the Andromeda mosaic (M 31)** filling in panel by panel. Also a way to try StarParty before you own a Seestar.
 - **Never controls the telescope**: you keep using the Seestar app as usual. StarParty only listens.
 - **Works without Internet** during the evening (only the local Wi-Fi to the Seestar), once the licence is activated: it needs a connection at least once a month. English and French.
 
@@ -85,7 +91,9 @@ StarParty checks this page at start-up, announces new versions on its start scre
 
 ## Privacy
 
-Your pictures never leave your computer. StarParty only goes online to check for updates (this page) and for the licence: at activation and about once a day, it sends [Polar](https://polar.sh) the licence key, an identifier drawn at random for this computer and the system name (macOS or Windows). Never your name, your computer's name or your pictures. Feedback reports are only sent if you click, after you have read them.
+Your pictures never leave your computer. StarParty only goes online to check for updates (this page), for anonymous statistics (below) and for the licence: at activation and about once a day, it sends [Polar](https://polar.sh) the licence key, an identifier drawn at random for this computer and the system name (macOS or Windows). Never your name, your computer's name or your pictures. Feedback reports are only sent if you click, after you have read them.
+
+**Anonymous statistics** (on by default, can be turned off in Settings): StarParty tells [Aptabase](https://aptabase.com) (EU servers, IP addresses not kept) when this installation reaches a main step for the first time (first launch, first Seestar found, first night, licence requested, licence activated), and once a day that it was started. Each message carries only the step, StarParty's version, the system (macOS or Windows), the processor type and the language. No identifier: nobody, and no computer, can be recognised from it.
 
 ## Notes
 
@@ -98,9 +106,15 @@ Your pictures never leave your computer. StarParty only goes online to check for
 
 ## Français
 
-**Le ciel du Seestar sur grand écran.**
+**L'univers, c'est mieux à plusieurs.**
+
+StarParty ne remplace pas l'expérience Seestar : il la partage.
 
 StarParty affiche sur une TV ou un projecteur ce que photographie votre **Seestar de ZWO** (S50, S50 Pro), en direct, pendant que l'image se construit pose après pose. Pour les soirées d'observation, les clubs d'astronomie, les écoles et les soirées en famille : tout le monde voit la nébuleuse apparaître ensemble, au lieu de se serrer autour d'un téléphone.
+
+Le Seestar enregistre ses empilements bruts : pour les rendre beaux, il faut normalement les retravailler à la main après coup. **StarParty les améliore en direct, dès les premières poses**, pour toute l'assistance.
+
+![Le même empilement de M 42 : brut du Seestar, puis amélioré en direct par StarParty](docs/before-after-fr.jpg)
 
 ![StarParty affiche M 42 pendant l'empilement du Seestar](docs/stacking-fr.png)
 
@@ -109,11 +123,11 @@ StarParty affiche sur une TV ou un projecteur ce que photographie votre **Seesta
 - **Trouve le Seestar tout seul** sur le Wi-Fi : aucune adresse à taper.
 - **Affiche chaque nouvelle image empilée** dès que le Seestar la produit, avec le nom de la cible, le temps d'intégration, le nombre de poses et l'avancement de la mosaïque. Aussi la vidéo en direct du Seestar en mode Paysage.
 - **Dit au public ce qu'il regarde** : type d'objet, constellation, distance, une anecdote, et depuis combien de temps sa lumière voyage (148 objets, hors ligne), plus les autres objets présents dans le champ (par exemple M 32 et M 110 à côté d'Andromède).
-- **Améliore l'image** (un clic, ou automatiquement à chaque image) : StarParty retire le gradient de pollution lumineuse, neutralise le fond de ciel, équilibre les couleurs, réduit le bruit et renforce les détails, sur votre ordinateur, en une seconde environ. **Nouveau : le curseur *Étoiles*** rend les étoiles discrètes pour faire ressortir nébuleuses et galaxies.
+- **Améliore l'image** (un clic, ou automatiquement à chaque image) : StarParty retire le gradient de pollution lumineuse, neutralise le fond de ciel, équilibre les couleurs, réduit le bruit et renforce les détails, sur votre ordinateur, en une seconde environ. Les bras et le disque faibles des galaxies ressortent sans griser le ciel. Le curseur *Étoiles* rend les étoiles discrètes pour faire ressortir nébuleuses et galaxies.
 - **Fenêtre TV et plein écran** pour un second écran ou un projecteur ; rotation, zoom, remplissage de l'écran.
 - **Vos propres photos aussi** : glissez un export du Seestar (ou tout JPEG/PNG) pour l'afficher et l'améliorer.
 - **Mode nuit rouge** qui préserve la vision nocturne de tous.
-- **Démo pour les nuits nuageuses** : trois vraies soirées au Seestar (M 42, M 33, NGC 891) rejouées pose après pose, en version normale ou améliorée. Permet aussi d'essayer StarParty avant d'avoir un Seestar.
+- **Démo pour les nuits nuageuses** : quatre vraies soirées au Seestar rejouées pose après pose, en version normale ou améliorée : M 42, M 33, NGC 891 et **nouveau : la mosaïque d'Andromède (M 31)** qui se remplit panneau par panneau. Permet aussi d'essayer StarParty avant d'avoir un Seestar.
 - **Ne pilote jamais le télescope** : vous utilisez l'app Seestar comme d'habitude, StarParty ne fait qu'écouter.
 - **Fonctionne sans Internet** pendant la soirée (seulement le Wi-Fi local vers le Seestar), une fois la licence activée : une connexion au moins une fois par mois. Français et anglais.
 
@@ -181,7 +195,9 @@ StarParty consulte cette page au démarrage, annonce les nouvelles versions sur 
 
 ## Confidentialité
 
-Vos images ne quittent jamais votre ordinateur. StarParty ne va sur Internet que pour les mises à jour (cette page) et pour la licence : à l'activation puis environ une fois par jour, il envoie à [Polar](https://polar.sh) la clé de licence, un identifiant tiré au hasard pour cet ordinateur et le nom du système (macOS ou Windows). Jamais votre nom, celui de l'ordinateur ni vos images. Les rapports de feedback ne partent que si vous cliquez, après les avoir relus.
+Vos images ne quittent jamais votre ordinateur. StarParty ne va sur Internet que pour les mises à jour (cette page), pour des statistiques anonymes (ci-dessous) et pour la licence : à l'activation puis environ une fois par jour, il envoie à [Polar](https://polar.sh) la clé de licence, un identifiant tiré au hasard pour cet ordinateur et le nom du système (macOS ou Windows). Jamais votre nom, celui de l'ordinateur ni vos images. Les rapports de feedback ne partent que si vous cliquez, après les avoir relus.
+
+**Statistiques anonymes** (activées d'office, désactivables dans Réglages) : StarParty signale à [Aptabase](https://aptabase.com) (serveurs en Europe, adresses IP non conservées) quand cette installation franchit une grande étape pour la première fois (premier lancement, premier Seestar trouvé, première soirée, licence demandée, licence activée), et une fois par jour qu'il a été lancé. Chaque message ne contient que l'étape, la version de StarParty, le système (macOS ou Windows), le type de processeur et la langue. Aucun identifiant : on ne peut reconnaître ni une personne ni un ordinateur.
 
 ## Remarques
 

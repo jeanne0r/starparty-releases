@@ -25,8 +25,17 @@ The Seestar saves its stacks raw: to make them shine, you would normally process
 - **Your own photos too**: drop a Seestar export (or any JPEG/PNG) to show and enhance it.
 - **Red night mode** that keeps everyone's eyes dark-adapted.
 - **Demo for cloudy nights**: four real Seestar nights replayed frame by frame, plain or enhanced: M 42, M 33, NGC 891 and **new: the Andromeda mosaic (M 31)** filling in panel by panel. Also a way to try StarParty before you own a Seestar.
-- **Never controls the telescope**: you keep using the Seestar app as usual. StarParty only listens.
+- **Never controls the telescope** unless you ask it to: you keep using the Seestar app as usual and StarParty only listens. (The 1.10.0 beta adds an optional, experimental pilot, off by default: see below.)
 - **Works without Internet** during the evening (only the local Wi-Fi to the Seestar), once the licence is activated: it needs a connection at least once a month. English and French.
+
+### Beta 1.10.0 (to try, not offered by the automatic update)
+
+[StarParty 1.10.0](https://github.com/jeanne0r/starparty-releases/releases/tag/v1.10.0) is a **pre-release**: download it by hand if you want to try it. Your settings and licence are kept.
+
+- **Simpler interface**: three buttons at the top (*Sky map*, *Display* for the TV window, full screen and night mode, and ☰ for settings and feedback) and fewer tools on the picture (*···* for rotate and zoom).
+- **Sky map**: the sky above you with the constellations, the Moon and the catalogue objects. *Tonight* lists the best placed objects (high in the sky, there for a while, not bothered by the Moon).
+- **Photo for the guests**: a QR code on the screen opens the picture on their phone, over the local Wi-Fi only, for 30 minutes.
+- **EXPERIMENTAL — driving the Seestar** (Settings › *Seestar pilot*, off by default). Enable *ASCOM Alpaca* in the Seestar app first. Touch an object on the map, then *Point and start*: StarParty points, recognises the stars and centres, focuses, then stacks live. It also offers a guided tour of several objects, pauses while clouds pass and writes the object names on the picture. It learns where the Seestar really points as the night goes on. Not perfect yet: for the first target of the night, start it in the Seestar app so that it does its horizontal calibration. Keep an eye on the arm and tell us what happens (☰ › Feedback).
 
 | Enhanced by StarParty | Settings | Night mode |
 |---|---|---|
@@ -130,8 +139,17 @@ Le Seestar enregistre ses empilements bruts : pour les rendre beaux, il faut nor
 - **Vos propres photos aussi** : glissez un export du Seestar (ou tout JPEG/PNG) pour l'afficher et l'améliorer.
 - **Mode nuit rouge** qui préserve la vision nocturne de tous.
 - **Démo pour les nuits nuageuses** : quatre vraies soirées au Seestar rejouées pose après pose, en version normale ou améliorée : M 42, M 33, NGC 891 et **nouveau : la mosaïque d'Andromède (M 31)** qui se remplit panneau par panneau. Permet aussi d'essayer StarParty avant d'avoir un Seestar.
-- **Ne pilote jamais le télescope** : vous utilisez l'app Seestar comme d'habitude, StarParty ne fait qu'écouter.
+- **Ne pilote jamais le télescope** sauf si vous le demandez : vous utilisez l'app Seestar comme d'habitude, StarParty ne fait qu'écouter. (La bêta 1.10.0 ajoute un pilotage facultatif et expérimental, désactivé par défaut : voir plus bas.)
 - **Fonctionne sans Internet** pendant la soirée (seulement le Wi-Fi local vers le Seestar), une fois la licence activée : une connexion au moins une fois par mois. Français et anglais.
+
+### Bêta 1.10.0 (à essayer, pas proposée par la mise à jour automatique)
+
+[StarParty 1.10.0](https://github.com/jeanne0r/starparty-releases/releases/tag/v1.10.0) est une **pré-version** : téléchargez-la à la main si vous voulez l'essayer. Vos réglages et votre licence sont conservés.
+
+- **Interface simplifiée** : trois boutons en haut (*Carte du ciel*, *Affichage* pour la fenêtre TV, le plein écran et le mode nuit, et ☰ pour les réglages et le feedback) et moins d'outils sur l'image (*···* pour la rotation et le zoom).
+- **Carte du ciel** : le ciel au-dessus de vous, avec les constellations, la Lune et les objets du catalogue. *Ce soir* liste les objets les mieux placés (hauts, là pour un moment, pas gênés par la Lune).
+- **Photo pour les invités** : un QR code à l'écran ouvre l'image sur leur téléphone, par le Wi-Fi local seulement, pendant 30 minutes.
+- **EXPÉRIMENTAL — pilotage du Seestar** (Réglages › *Pilotage du Seestar*, désactivé par défaut). Activez d'abord *ASCOM Alpaca* dans l'app Seestar. Touchez un objet sur la carte, puis *Pointer et démarrer* : StarParty pointe, reconnaît les étoiles et centre, fait la mise au point, puis empile en direct. Il propose aussi une visite guidée de plusieurs objets, fait une pause quand passent des nuages et écrit le nom des objets sur l'image. Il apprend au fil de la soirée où le Seestar pointe vraiment. Pas encore parfait : pour la première cible de la soirée, lancez-la dans l'app Seestar pour qu'il fasse son étalonnage horizontal. Gardez un œil sur le bras et dites-nous ce qui se passe (☰ › Feedback).
 
 | Améliorée par StarParty | Réglages | Mode nuit |
 |---|---|---|

@@ -25,12 +25,12 @@ The Seestar saves its stacks raw: to make them shine, you would normally process
 - **Your own photos too**: drop a Seestar export (or any JPEG/PNG) to show and enhance it.
 - **Red night mode** that keeps everyone's eyes dark-adapted.
 - **Demo for cloudy nights**: four real Seestar nights replayed frame by frame, plain or enhanced: M 42, M 33, NGC 891 and **new: the Andromeda mosaic (M 31)** filling in panel by panel. Also a way to try StarParty before you own a Seestar.
-- **Never controls the telescope** unless you ask it to: you keep using the Seestar app as usual and StarParty only listens. (The 1.10.1 beta adds an optional, experimental pilot, off by default: see below.)
+- **Never controls the telescope** unless you ask it to: you keep using the Seestar app as usual and StarParty only listens. (Since 1.10, an optional, experimental pilot, off by default: see below.)
 - **Works without Internet** during the evening (only the local Wi-Fi to the Seestar), once the licence is activated: it needs a connection at least once a month. English and French.
 
-### Beta 1.10.1 (to try, not offered by the automatic update)
+### New in 1.10
 
-[StarParty 1.10.1](https://github.com/jeanne0r/starparty-releases/releases/tag/v1.10.1) is a **pre-release**: download it by hand if you want to try it. Your settings and licence are kept.
+StarParty 1.10 is offered by the automatic update (Settings › *Check for updates*). Your settings and licence are kept.
 
 - **Simpler interface**: three buttons at the top (*Sky map*, *Display* for the TV window, full screen and night mode, and ☰ for settings and feedback) and fewer tools on the picture (*···* for rotate and zoom).
 - **Sky map**: the sky above you with the constellations, the Moon and the catalogue objects. *Tonight* lists the best placed objects (high in the sky, there for a while, not bothered by the Moon). Works without a Seestar too: *Use my location*, or type the latitude and longitude (rounded to 0.5°, kept on your computer).
@@ -139,12 +139,12 @@ Le Seestar enregistre ses empilements bruts : pour les rendre beaux, il faut nor
 - **Vos propres photos aussi** : glissez un export du Seestar (ou tout JPEG/PNG) pour l'afficher et l'améliorer.
 - **Mode nuit rouge** qui préserve la vision nocturne de tous.
 - **Démo pour les nuits nuageuses** : quatre vraies soirées au Seestar rejouées pose après pose, en version normale ou améliorée : M 42, M 33, NGC 891 et **nouveau : la mosaïque d'Andromède (M 31)** qui se remplit panneau par panneau. Permet aussi d'essayer StarParty avant d'avoir un Seestar.
-- **Ne pilote jamais le télescope** sauf si vous le demandez : vous utilisez l'app Seestar comme d'habitude, StarParty ne fait qu'écouter. (La bêta 1.10.1 ajoute un pilotage facultatif et expérimental, désactivé par défaut : voir plus bas.)
+- **Ne pilote jamais le télescope** sauf si vous le demandez : vous utilisez l'app Seestar comme d'habitude, StarParty ne fait qu'écouter. (Depuis la 1.10, un pilotage facultatif et expérimental, désactivé par défaut : voir plus bas.)
 - **Fonctionne sans Internet** pendant la soirée (seulement le Wi-Fi local vers le Seestar), une fois la licence activée : une connexion au moins une fois par mois. Français et anglais.
 
-### Bêta 1.10.1 (à essayer, pas proposée par la mise à jour automatique)
+### Nouveau dans la 1.10
 
-[StarParty 1.10.1](https://github.com/jeanne0r/starparty-releases/releases/tag/v1.10.1) est une **pré-version** : téléchargez-la à la main si vous voulez l'essayer. Vos réglages et votre licence sont conservés.
+StarParty 1.10 est proposée par la mise à jour automatique (Réglages › *Rechercher une mise à jour*). Vos réglages et votre licence sont conservés.
 
 - **Interface simplifiée** : trois boutons en haut (*Carte du ciel*, *Affichage* pour la fenêtre TV, le plein écran et le mode nuit, et ☰ pour les réglages et le feedback) et moins d'outils sur l'image (*···* pour la rotation et le zoom).
 - **Carte du ciel** : le ciel au-dessus de vous, avec les constellations, la Lune et les objets du catalogue. *Ce soir* liste les objets les mieux placés (hauts, là pour un moment, pas gênés par la Lune). Marche aussi sans Seestar : *Utiliser ma position*, ou latitude et longitude à la main (arrondies à 0,5°, gardées sur votre ordinateur).

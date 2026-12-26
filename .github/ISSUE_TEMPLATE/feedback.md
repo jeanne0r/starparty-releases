@@ -1,6 +1,6 @@
 ---
-name: General feedback / Avis général
-about: A comment or a remark / Un commentaire, une remarque
+name: General feedback
+about: A comment or a remark
 title: "[Feedback] "
 labels: feedback
 ---

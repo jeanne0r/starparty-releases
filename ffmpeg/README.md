@@ -14,18 +14,3 @@ StarParty uses [FFmpeg](https://ffmpeg.org) only to read the Seestar's camera vi
   your own from this source and put it in its place.
 
 FFmpeg is a trademark of Fabrice Bellard, originator of the FFmpeg project.
-
----
-
-# FFmpeg dans StarParty
-
-StarParty n'utilise [FFmpeg](https://ffmpeg.org) que pour lire la vidéo de la caméra
-du Seestar (RTSP, H.264 ou H.265) et en faire des images pour l'écran.
-
-- **Licence :** GNU LGPL 2.1 ou ultérieure (`FFmpeg-LICENSE.txt`). Aucune option
-  `--enable-gpl`, `--enable-version3` ou `--enable-nonfree`, aucune bibliothèque
-  externe : seulement le code de FFmpeg. Le script de compilation refuse le reste.
-- **Code source :** l'archive FFmpeg d'origine, non modifiée, est jointe à cette
-  publication, avec `build.sh`, la recette complète de compilation.
-- **Le remplacer :** FFmpeg est un programme séparé, à côté de StarParty. Vous
-  pouvez compiler le vôtre à partir de ce code et le mettre à sa place.
